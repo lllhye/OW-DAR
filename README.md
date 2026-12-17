@@ -1,2 +1,2 @@
 # OW-DAR
-Code for OW-DAR (AAAI2026)
+Code for OW-DAR
